@@ -10,7 +10,8 @@
 /services/retention-assessment/index.html /advisory/retention-assessment/ 301
 /services/retention-assessment/* /advisory/retention-assessment/ 301
 /services /advisory/ 301
-/services/* /advisory/ 301
+/services/ /advisory/ 301
+/services/index.html /advisory/ 301
 /leadership /about/ 301
 /leadership/* /about/ 301
 /about/index.html /about/ 301
