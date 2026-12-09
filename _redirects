@@ -1,0 +1,15 @@
+/index.html / 301
+/projects /work/ 301
+/projects/ /work/ 301
+/projects/index.html /work/ 301
+/projects/harman-customer-success/* /work/harman-customer-success/ 301
+/projects/harman-presales/* /work/harman-presales/ 301
+/projects/logile-escalations/* /work/logile-escalations/ 301
+/services/retention-assessment/* /advisory/retention-assessment/ 301
+/services /advisory/ 301
+/services/* /advisory/ 301
+/leadership /about/ 301
+/leadership/* /about/ 301
+/about/index.html /about/ 301
+/contact/index.html /contact/ 301
+/writing/index.html /writing/ 301
