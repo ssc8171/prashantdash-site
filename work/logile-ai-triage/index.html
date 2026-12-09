@@ -4,11 +4,11 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Cutting manual ticket sorting with AI triage | Prashant Dash</title>
-<meta name="description" content="Agents spent hours each week reading, sorting and routing tickets by hand. I introduced AI-assisted triage in two support workflows.">
+<meta name="description" content="Agents spent hours each week reading, sorting and routing tickets by hand, and tickets with the wrong category, priority or team bounced between teams. I introduced AI-assisted triage in two support workflows.">
 <link rel="canonical" href="https://www.prashantdash.com/work/logile-ai-triage/">
 <meta property="og:type" content="website">
 <meta property="og:title" content="Cutting manual ticket sorting with AI triage | Prashant Dash">
-<meta property="og:description" content="Agents spent hours each week reading, sorting and routing tickets by hand. I introduced AI-assisted triage in two support workflows.">
+<meta property="og:description" content="Agents spent hours each week reading, sorting and routing tickets by hand, and tickets with the wrong category, priority or team bounced between teams. I introduced AI-assisted triage in two support workflows.">
 <meta property="og:url" content="https://www.prashantdash.com/work/logile-ai-triage/">
 <meta property="og:image" content="https://www.prashantdash.com/assets/og-image.jpg">
 <meta name="twitter:card" content="summary_large_image">
@@ -31,12 +31,26 @@
 <a class="link small" href="/work/">← All case studies</a>
 <p class="label">Logile · AI in support · 2026</p>
 <h1 class="h1">Cutting manual ticket sorting with AI triage</h1>
-<p class="lead">Agents spent hours each week reading, sorting and routing tickets by hand. I introduced AI-assisted triage in two support workflows.</p>
+<p class="lead">Agents spent hours each week reading, sorting and routing tickets by hand, and tickets with the wrong category, priority or team bounced between teams. I introduced AI-assisted triage in two support workflows.</p>
 </div>
 <div class="stats"><div><p class="big blue">3 to 4 h</p><p>Sorting saved per agent weekly (estimate)</p></div><div><p class="big blue">2</p><p>Support workflows</p></div></div>
 <div class="prose">
 <section><h2>My role</h2><p>I led Customer Success and Support at Logile and sponsored the triage change.</p></section>
-<section><h2>What I changed</h2><p>AI-assisted triage in two support workflows, with agents still owning the routing decision. We compared weekly manual sorting time before and after.</p></section>
+<section><h2>What I changed</h2><p>In two support workflows, AI suggested the category, priority and destination team for each ticket, with a confidence score. High-confidence tickets routed automatically. Lower scores, and high-risk tickets, went to an agent to confirm or triage. Agent corrections fed back to improve the scores.</p></section>
+<figure class="flow" aria-label="How AI triage changed ticket routing at Logile">
+<div class="lane"><p class="label">Before: all by hand</p>
+<div class="row"><div class="box"><strong>New ticket</strong><span>Lands in queue</span></div><span class="arr" aria-hidden="true">→</span><div class="box"><strong>Agent reads</strong><span>Every ticket</span></div><span class="arr" aria-hidden="true">→</span><div class="box"><strong>Agent sorts</strong><span>Category, priority</span></div><span class="arr" aria-hidden="true">→</span><div class="box"><strong>Agent routes</strong><span>Picks a team</span></div></div>
+<p class="note">↻ A wrong category, priority or team sent tickets bouncing between teams.</p></div>
+<div class="lane"><p class="label">After: AI scores every ticket, a person handles the doubtful ones</p>
+<div class="split"><div class="box" style="flex:.8 1 0"><strong>New ticket</strong><span>Lands in queue</span></div><span class="arr" aria-hidden="true">→</span>
+<div class="box ai"><strong>AI suggests</strong><span>Category, priority, team</span><span>Confidence score 0 to 100</span></div><span class="arr" aria-hidden="true">→</span>
+<div class="branches"><div class="box ai"><strong>Auto-routed</strong><span>Score 85 or above</span></div><div class="box me"><strong>Agent confirms</strong><span>Score 60 to 84</span></div><div class="box me"><strong>Agent triages</strong><span>Below 60, or high risk</span></div></div></div>
+<p class="note">High risk means outages, key accounts or security issues. These always go to a person, whatever the score.</p>
+<p class="note">↻ Every agent correction is fed back, so the scores improve over time.</p></div>
+<div class="lane"><p class="label">Weekly sorting time per agent</p>
+<div class="bars"><span>Before</span><div class="bar"></div><span>After</span><div class="bar after"></div><div class="saved"><span class="tiny">Bars not to scale</span><strong>3 to 4 h saved</strong></div></div></div>
+<figcaption class="tiny muted">Thresholds shown are typical examples. Tools are not named.</figcaption>
+</figure>
 <section><h2>What moved</h2><p>An estimated 3 to 4 hours of manual sorting saved per agent per week.</p><p class="note">How measured: The saving is an estimate from comparing weekly manual sorting before and after AI triage in the two workflows.</p></section>
 </div>
 <figure class="sample">
